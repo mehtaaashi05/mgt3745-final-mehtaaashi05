@@ -38,7 +38,14 @@ matching.
 | F-04-4: Guide selection keeps both areas available. | Test + manual | `evals/f04-guide.test.js`; browser check |
 | F-04-5: Guide selection does not change searchable directory data. | Test | `evals/f04-guide.test.js` |
 
-## 4. Error-analysis log
+## 4. Judgment eval
+
+The judgment record is [evals/judgment.md](../evals/judgment.md). It separates
+code correctness from human judgment and requires a second grader to inspect
+the raw page and evidence. It is not complete until that grader is named and
+the result is recorded.
+
+## 5. Error-analysis log
 
 | Failure | Count | Source | Category |
 |---|---:|---|---|
@@ -50,21 +57,27 @@ matching.
 | Judgment rubric disagreement on change scope | 1 | judgment eval | rubric |
 | Generated zip dependency licenses were not audited | 1 | DDR review | cannot verify |
 
-## 5. Current verification
+## 6. Current verification
 
 Run `npm test` for static directory and guide checks. Automated checks use
 fictional records; they do not prove that employees opted in or that interns
 can reach real employees.
 
-No real-user search test has been completed yet. After deployment, ask an
-intern to find a specified fictional profile and record the role, date,
-outcome, and disappointment response in [FEEDBACK.md](../docs/FEEDBACK.md).
-This evaluates findability only, not real employee matching.
+**RAT verdict:** Refuted only as a real-match claim. The static prototype can
+demonstrate search and guide usability with fictional profiles, but it does not
+test whether a real employee is available or whether the search changes
+exploration behavior. That claim remains gated on real-user evidence.
+
+**Production verdict:** The deployed URL is live and the static asset flow
+works. Three role-only observations are recorded in
+[FEEDBACK.md](../docs/FEEDBACK.md). One searched for a profile, one prepared
+an entry, and one used the guide. This supports early usability; it does not
+prove real employee matching or product-market fit.
 
 The site is not considered deployed until the GitHub Pages workflow succeeds
 and its public URL is verified.
 
-## 6. Historical HW3/HW4 records
+## 7. Historical HW3/HW4 records
 
 Earlier evaluations covered localStorage and an intended Worker/D1 API. Those
 results describe previous iterations; they are not evidence that the current

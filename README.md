@@ -4,7 +4,7 @@
 
 **Deployed URL:** [Deployed Build](https://mehtaaashi05.github.io/mgt3745-final-mehtaaashi05/)
 
-**Status:** Static JSON search and local request-snippet preview work locally. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
+**Status:** Static JSON search and local request-snippet preview are deployed. `npm test` passes 11/11 evals. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
 
 **Hours spent:** 4-6 hours
 

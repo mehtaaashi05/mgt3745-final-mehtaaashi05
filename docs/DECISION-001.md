@@ -85,7 +85,7 @@ Owner and deadline (unchanged): Aashi Mehta, 2026-12-14.
 Result (n = 3, counts only):
 
 - **Outcome:** 3 of 3 users completed their role's task. The Business Credit
-  intern role-player searched and found both matching profiles (2026-11-11).
+  intern searched and found both matching profiles (2026-11-11).
   The Treasury Management manager prepared an opt-in entry (2026-11-24). The
   marketing intern used the line-of-business guide to prepare questions
   (2026-11-23).
@@ -100,8 +100,8 @@ Result (n = 3, counts only):
 Decision: **ship** the static fictional directory as the deliverable, which
 is the default action. Real employee data stays out of scope.
 
-Limits: one user per task, so each task has n = 1. One of the three users was
-a classmate role-playing an intern. This is an early problem-solution signal,
+Limits: one user per task, so each task has n = 1. One of the three users, an
+intern, is also my classmate. This is an early problem-solution signal,
 not evidence of product-market fit. The only "very disappointed" answer came
 from the employee side (the manager), not the primary intern user.
 

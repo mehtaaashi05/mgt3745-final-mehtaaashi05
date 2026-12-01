@@ -11,11 +11,10 @@ Do not read /curiosity unless asked.
 
 ## Rules
 
-- In [app.js](../app.js), use names that distinguish the directory's roles: `notes` is the saved list, `candidate` is the submitted value, and `nextNotes` is the proposed replacement. Do not collapse these into one variable or reuse the wrong one in a different stage of the flow.
+- In [app.js](../app.js), use names that distinguish the directory's roles: `notes` is the loaded directory list and `candidate` is the prepared opt-in request. Do not collapse these into one variable or reuse the wrong one in a different stage of the flow.
 - Put user-facing elements and their initial attributes in [index.html](../index.html), visual states in [styles.css](../styles.css), and storage or interaction decisions in [app.js](../app.js). A feature is incomplete when its logic is split across those ownership boundaries.
 - Comment the directory's invariants when they could be accidentally broken. Leave self-evident DOM operations uncommented.
 - Begin each commit message with an action verb and name the user-visible result (for example, "keep note text after a failed save."), never a vague message like "update files."
-- Never build SQL by concatenating strings. Use prepare(...).bind(...).
 - Never write a credential, token, or key into any file in this repository.
 - Never add a dependency without adding a row to TOOLS.md.
 - Handle failed responses on the page. Never throw to the console.

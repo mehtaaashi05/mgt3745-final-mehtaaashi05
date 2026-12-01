@@ -21,7 +21,7 @@ It does not cover formal transfer or rotation applications, scheduling, performa
 | F-01 | Opt-in directory of employees willing to have a 15-20 minute informal conversation with an intern from another team | Must-be | Both segments - Sept 08 | INT-02 succeeded via self-arranged cold outreach; INT-01 confirmed no formal way exists to find who is approachable. | Built as static curated JSON; fictional examples only |
 | F-02 | Explicit information-only and no-commitment framing on every conversation request | Performance | Hesitant Explorer - Sept 08 | INT-01 said “tell me about your team” felt less risky than “I want to move.” | Deferred beyond the directory boundary |
 | F-03 | Current manager notification framed as standard program participation with no-standing-impact guarantee | Performance | Hesitant Explorer - Sept 08 | INT-02's manager reacted positively, challenging the assumption that visibility itself is the risk. | Deferred; requires organizational workflow and authentication |
-| F-04 | Static content pages of typical work per line of business | Indifferent | Both segments - Sept 08 | INT-02 said shadowing, not reading, confirmed interest. | Selected for HW5 delegation; usefulness remains uncertain |
+| F-04 | Static content pages of typical work per line of business | Indifferent | Both segments - Sept 08 | INT-02 said shadowing, not reading, confirmed interest. | Built: static guide with two example areas (F-04-1 to F-04-5); one intern used it to prepare questions ([FEEDBACK.md](../docs/FEEDBACK.md)) |
 | F-05 | Formal application required just to start an exploratory conversation | Reverse | Both segments - Sept 08 | Both interviews showed that the value came from low-commitment, informal contact. | Rejected because it adds friction |
 | F-06 | Anonymized visibility into how many interns completed exploratory conversations | Attractive | Both segments - Sept 08 | This would target the perceived-versus-actual risk gap by normalizing exploration. | Deferred |
 
@@ -37,19 +37,38 @@ F-04 adds a small, static guide to typical work by line of business, alongside t
 
 ### F-04 acceptance criteria (EARS)
 
-- WHEN an intern opens the guide, THE SYSTEM SHALL show the available example areas: Business Credit and Treasury Management.
-- WHEN an intern selects an area, THE SYSTEM SHALL display its summary of typical work and at least one conversation starter.
-- WHEN an intern selects a different area, THE SYSTEM SHALL show the newly selected area's content while keeping the other area available.
-- THE SYSTEM SHALL label each summary as illustrative, not an official role description or transfer recommendation.
-- WHEN an intern selects a guide area, THE SYSTEM SHALL keep the static directory available without changing its JSON data.
+| ID | EARS row | Eval |
+|---|---|---|
+| F-04-1 | WHEN an intern opens the guide, THE SYSTEM SHALL show the available example areas: Business Credit and Treasury Management. | `evals/f04-guide.test.js` |
+| F-04-2 | WHEN an intern selects an area, THE SYSTEM SHALL display its summary of typical work and at least one conversation starter. | `evals/f04-guide.test.js` |
+| F-04-3 | THE SYSTEM SHALL label each summary as illustrative, not an official role description or transfer recommendation. | `evals/f04-guide.test.js` |
+| F-04-4 | WHEN an intern selects a different area, THE SYSTEM SHALL show the newly selected area's content while keeping the other area available. | `evals/f04-guide.test.js` |
+| F-04-5 | WHEN an intern selects a guide area, THE SYSTEM SHALL keep the static directory available without changing its JSON data. | `evals/f04-guide.test.js` |
 
 ## F-01 acceptance criteria (EARS)
 
-- WHEN an intern opens the directory, THE SYSTEM SHALL load fictional curated profiles from `data/directory.json` and identify them as examples.
-- WHEN an intern searches, THE SYSTEM SHALL match profile names, teams, and topics without regard to letter case.
-- WHEN an employee completes the request form, THE SYSTEM SHALL display a copyable JSON snippet locally and SHALL NOT send or publish the submitted details.
-- THE SYSTEM SHALL show an on-page error if the curated directory cannot be loaded or contains malformed profiles.
-- BEFORE any real profile is published, THE SYSTEM SHALL require an approved private intake and removal process, explicit permission, maintainer review, and redeployment.
+| ID | EARS row | Eval | Built by |
+|---|---|---|---|
+| F-01a | WHEN an intern opens the directory, THE SYSTEM SHALL load fictional curated profiles from `data/directory.json` and identify them as examples. | `evals/f01.test.js` | Copilot-assisted ([DDR-004](../docs/DDR-004.md)) |
+| F-01b | WHEN an intern searches, THE SYSTEM SHALL match profile names, teams, and topics without regard to letter case. | `evals/f01.test.js` | Copilot-assisted ([DDR-004](../docs/DDR-004.md)) |
+| F-01c | WHEN an employee completes the request form, THE SYSTEM SHALL display a copyable JSON snippet locally and SHALL NOT send or publish the submitted details. | `evals/f01.test.js` | **By hand** ([DDR-006](../docs/DDR-006.md)) |
+| F-01d | WHEN an employee prepares a request, THE SYSTEM SHALL leave the curated directory data unchanged. | `evals/f01.test.js` | Copilot-assisted ([DDR-004](../docs/DDR-004.md)) |
+| F-01e | THE SYSTEM SHALL show an on-page error if the curated directory cannot be loaded or contains malformed profiles. | `evals/f01.test.js` | Copilot-assisted ([DDR-004](../docs/DDR-004.md)) |
+| F-01f | IF any request field is blank or only whitespace, THEN THE SYSTEM SHALL show an on-page message and SHALL NOT create a snippet. | `evals/f01.test.js` | **By hand** ([DDR-006](../docs/DDR-006.md)) |
+| F-01g | BEFORE any real profile is published, THE SYSTEM SHALL require an approved private intake and removal process, explicit permission, maintainer review, and redeployment. | Process gate, checked by review; `npm run metric:findability` guardrail confirms the data stays fictional | Not code |
+
+F-01d and F-01f were tested from 2026-11-11 but had no EARS sentence here
+until 2026-12-01; the IDs on every row were added the same day so each row
+maps to the eval that checks it.
+
+## Exclusions
+
+- Messaging, scheduling, or arranging conversations.
+- Formal transfer or rotation applications (F-05, rejected).
+- Manager notification and no-standing-impact guarantee (F-03, deferred).
+- Identity verification, login, and real employee profiles.
+- Submitting or publishing the opt-in request; the form is local only.
+- Anonymized participation counts (F-06, deferred).
 
 ## Constraints
 

@@ -34,6 +34,11 @@ removal process, real employee profiles, and automated publishing.
 - **Guardrail:** all 11 code evals pass, and no real employee data or submitted
   opt-in request is added to the public directory.
 
+Revised on 2026-12-01, after the evidence: the outcome now counts each user
+completing their role's core task (search, opt-in, or guide), and the
+disappointment threshold counts "very" or "somewhat" as positive. See
+[DECISION-001](../docs/DECISION-001.md) for the original and revised criteria.
+
 ## Constraints
 
 The project is a zero-budget static site using a checked-in JSON file and no

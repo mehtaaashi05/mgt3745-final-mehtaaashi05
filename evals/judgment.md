@@ -16,4 +16,4 @@ the student's summary of the result. Give raw access to the URL, source files,
 | J-02 | A new user can locate a fictional profile by name, team, or topic. | Pass. I tried to find business credit through the search bar and it populated the correct entries.|
 | J-03 | The LOB guide distinguishes illustrative summaries from official role descriptions. | Pass. It clearly states that they are not official job descriptions. |
 | J-04 | The opt-in form clearly does not submit or publish anything. | Pass. It clearly sates that this form will not officially submit or publish anything. |
-| J-05 | The page remains understandable at a narrow mobile width. | Pass. I have virtually no background on this concept but I was able to navigate the page and understand the purpose.|
+| J-05 | The page remains understandable at a narrow mobile width. | Pass. I have virtually no background on this concept but I was able to navigate the page and understand the purpose. I also opened it on my phone and nothing was cut off.|

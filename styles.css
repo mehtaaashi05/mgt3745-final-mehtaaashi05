@@ -171,7 +171,8 @@ button:hover {
 
 .guide-button.is-active {
   background: var(--color-accent);
-  color: #fff;
+  /* White on gold fails contrast (STYLE.md); primary on gold passes. */
+  color: var(--color-primary);
   border-color: var(--color-accent);
 }
 

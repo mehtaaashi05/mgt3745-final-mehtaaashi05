@@ -8,9 +8,9 @@
 > the same commit as the result. The three observations in
 > [FEEDBACK.md](FEEDBACK.md) are dated 2026-11-11, 2026-11-23, and 2026-11-24,
 > so they were collected before the criteria were committed. Treat the
-> resolution below as written after the evidence. The planned rerun of the
-> specified-search task is the first test against criteria that were committed
-> in advance.
+> resolution below as written after the evidence. The criteria were revised
+> again on 2026-12-01; see the revised criteria and resolution at the end of
+> this file.
 
 Default action: ship the static fictional directory and keep real opt-in data
 out of scope.

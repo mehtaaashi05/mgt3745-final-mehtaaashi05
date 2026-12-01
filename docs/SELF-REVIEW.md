@@ -2,7 +2,7 @@
 
 | Criterion | Evidence (link) | What I would improve |
 |---|---|---|
-| Specification | [PROJECT.md](../context/PROJECT.md), [FEATURES.md](../context/FEATURES.md), [USERS.md](../context/USERS.md) | Real-user evidence is recorded; rerun the specified findability outcome. |
+| Specification | [PROJECT.md](../context/PROJECT.md), [FEATURES.md](../context/FEATURES.md), [USERS.md](../context/USERS.md) | Real-user evidence is recorded (n = 3, one user per task); a same-task rerun with more users would strengthen the findability claim. |
 | Architecture | [ADR-002.md](ADR-002.md), [ARCHITECTURE.md](../context/ARCHITECTURE.md) | Revisit static curation only if an approved private opt-in and removal process is funded. |
 | Implementation | [app.js](../app.js) (F-01c/F-01f hand-built, [DDR-006](DDR-006.md)), [index.html](../index.html), [styles.css](../styles.css), [directory.json](../data/directory.json) | Improve the local request experience only after real findability evidence identifies a need. |
 | Delegation | [DDR-LOG.md](DDR-LOG.md), [DDR-002](DDR-LOG.md) | Preserve pre-build DDR commits and verify the output independently; do not treat a builder as the only grader. |

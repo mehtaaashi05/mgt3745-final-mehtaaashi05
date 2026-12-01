@@ -42,8 +42,8 @@ matching.
 
 The judgment record is [evals/judgment.md](../evals/judgment.md). It separates
 code correctness from human judgment and requires a second grader to inspect
-the raw page and evidence. It is not complete until that grader is named and
-the result is recorded.
+the raw page and evidence. Completed 2026-12-01 by a classmate not involved in
+the project: 5 of 5 items Pass.
 
 ## 5. Error-analysis log
 

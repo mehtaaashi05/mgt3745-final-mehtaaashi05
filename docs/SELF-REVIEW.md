@@ -2,11 +2,11 @@
 
 | Criterion | Evidence (link) | What I would improve |
 |---|---|---|
-| Specification | [PROJECT.md](../context/PROJECT.md), [FEATURES.md](../context/FEATURES.md), [USERS.md](../context/USERS.md) | Real-user evidence is recorded; rerun the specified findability outcome and complete the judgment record. |
+| Specification | [PROJECT.md](../context/PROJECT.md), [FEATURES.md](../context/FEATURES.md), [USERS.md](../context/USERS.md) | Real-user evidence is recorded; rerun the specified findability outcome. |
 | Architecture | [ADR-002.md](ADR-002.md), [ARCHITECTURE.md](../context/ARCHITECTURE.md) | Revisit static curation only if an approved private opt-in and removal process is funded. |
-| Implementation | [app.js](../app.js), [index.html](../index.html), [styles.css](../styles.css), [directory.json](../data/directory.json) | Improve the local request experience only after real findability evidence identifies a need. |
+| Implementation | [app.js](../app.js) (F-01c/F-01f hand-built, [DDR-006](DDR-006.md)), [index.html](../index.html), [styles.css](../styles.css), [directory.json](../data/directory.json) | Improve the local request experience only after real findability evidence identifies a need. |
 | Delegation | [DDR-LOG.md](DDR-LOG.md), [DDR-002](DDR-LOG.md) | Preserve pre-build DDR commits and verify the output independently; do not treat a builder as the only grader. |
-| Verification | [EVALS.md](../context/EVALS.md), [f01.test.js](../evals/f01.test.js), [f04-guide.test.js](../evals/f04-guide.test.js), [FEEDBACK.md](FEEDBACK.md) | Record a second-grader judgment result; distinguish code verification from three small real-user observations. |
+| Verification | [EVALS.md](../context/EVALS.md), [f01.test.js](../evals/f01.test.js), [f04-guide.test.js](../evals/f04-guide.test.js), [FEEDBACK.md](FEEDBACK.md) | Second-grader judgment recorded 2026-12-01 (5 of 5 Pass, [judgment.md](../evals/judgment.md)); keep distinguishing code verification from three small real-user observations. |
 | Communication | [README.md](../README.md), [DEPLOY.md](DEPLOY.md), [FEEDBACK.md](FEEDBACK.md), [DECISION-001.md](DECISION-001.md) | Keep the resolved decision and production boundary explicit. |
 | Craft | [STYLE.md](../context/STYLE.md), [STANDARDS.md](../context/STANDARDS.md), [DESIGN.md](../context/DESIGN.md) | Keep design tokens synchronized and continue to keep failures visible on the page. |
 

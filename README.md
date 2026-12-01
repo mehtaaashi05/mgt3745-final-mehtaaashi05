@@ -6,7 +6,7 @@
 
 **Status:** Static JSON search and local request-snippet preview are deployed. `npm test` passes 11/11 evals. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
 
-**Hours spent:** 4-6 hours
+**Hours spent:** 12-14 hours
 
 ## See It Work
 

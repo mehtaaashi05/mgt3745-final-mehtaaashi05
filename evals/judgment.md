@@ -7,7 +7,7 @@ Date: 12-01-2026.
 Evidence: the deployed URL, repository source, `npm test`, and this rubric.
 
 A second grader must inspect the deployed page and repository without seeing
-the student's summary of the result. Give raw access to the URL, source files,
+my summary of the result. Give raw access to the URL, source files,
 `npm test`, and this rubric.
 
 | Item | Rubric | Result |

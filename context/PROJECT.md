@@ -12,6 +12,16 @@ directory gives them a low-commitment way to find an employee who has opted in
 to a short conversation, while keeping the example data fictional and
 non-sensitive.
 
+## Reframe
+
+- **Original framing:** help interns transfer to another team.
+- **Reframe:** help curiosity not look like disloyalty.
+- **Why:** my interviews showed that fear of disloyalty delays exploration even
+  when managers respond positively. INT-01 said most managers "understand that
+  interns are exploring their careers," and INT-02's manager reacted well. The
+  barrier is the first informal conversation, not the transfer itself
+  ([USERS.md](USERS.md)).
+
 ## Who it is for
 
 Primary users are hesitant interns exploring another team's work. Secondary

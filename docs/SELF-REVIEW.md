@@ -13,10 +13,6 @@
 ## Homogenization Check
 What about this deliverable could AI not have generated without you?
 
-The human-specific evidence is the framing from my interviews, the explicit
-static-architecture Gate, the 2026-09-28 RAT and Prediction Stake, the rejected
-and accepted delegated approaches, and the decision criteria. The 11 passing
-code evals verify implementation behavior, but they cannot establish real
-employee matching or job-changing value. The remaining human decision will be
-whether real users completing the deployed task support keeping or changing the
-static scope.
+I interviewed a program manager ([INT-01](../context/USERS.md)) and an intern ([INT-02](../context/USERS.md)). Their stories showed that fear of disloyalty delays exploration even when managers respond positively, leading me to reframe the problem from "help interns transfer" to "help curiosity not look like disloyalty" ([`USERS.md`](../context/USERS.md), [`FEATURES.md`](../context/FEATURES.md)).
+
+I made the remaining human decisions: rejecting generated F-04 scope that drifted from [`STYLE.md`](../context/STYLE.md), backing out my own merged PR #3 and rebuilding the directory as static JSON ([`DDR-002.md`](DDR-002.md), [`DDR-004.md`](DDR-004.md), [`ADR-002.md`](ADR-002.md)), keeping every profiles fictional and opt-in data local, and writing the blank-field gate by hand ([`DDR-006.md`](DDR-006.md)). Three users and an independent 5-of-5 Pass suggest early problem-solution fit ([`FEEDBACK.md`](FEEDBACK.md), [`judgment.md`](../evals/judgment.md)), but do not prove product-market fit or real matching.

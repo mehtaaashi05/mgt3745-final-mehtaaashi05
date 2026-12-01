@@ -2,13 +2,21 @@
 
 | Criterion | Evidence (link) | What I would improve |
 |---|---|---|
-| Specification | | |
-| Architecture | | |
-| Implementation | | |
-| Delegation | | |
-| Verification | | |
-| Communication | | |
-| Craft | | |
+| Specification | [PROJECT.md](../context/PROJECT.md), [FEATURES.md](../context/FEATURES.md), [USERS.md](../context/USERS.md) | Real-user evidence is recorded; rerun the specified findability outcome and complete the judgment record. |
+| Architecture | [ADR-002.md](ADR-002.md), [ARCHITECTURE.md](../context/ARCHITECTURE.md) | Revisit static curation only if an approved private opt-in and removal process is funded. |
+| Implementation | [app.js](../app.js), [index.html](../index.html), [styles.css](../styles.css), [directory.json](../data/directory.json) | Improve the local request experience only after real findability evidence identifies a need. |
+| Delegation | [DDR-LOG.md](DDR-LOG.md), [DDR-002](DDR-LOG.md) | Preserve pre-build DDR commits and verify the output independently; do not treat a builder as the only grader. |
+| Verification | [EVALS.md](../context/EVALS.md), [f01.test.js](../evals/f01.test.js), [f04-guide.test.js](../evals/f04-guide.test.js), [FEEDBACK.md](FEEDBACK.md) | Record a second-grader judgment result; distinguish code verification from three small real-user observations. |
+| Communication | [README.md](../README.md), [DEPLOY.md](DEPLOY.md), [FEEDBACK.md](FEEDBACK.md), [DECISION-001.md](DECISION-001.md) | Keep the resolved decision and production boundary explicit. |
+| Craft | [STYLE.md](../context/STYLE.md), [STANDARDS.md](../context/STANDARDS.md), [DESIGN.md](../context/DESIGN.md) | Keep design tokens synchronized and continue to keep failures visible on the page. |
 
 ## Homogenization Check
-What about this deliverable could AI not have generated without you? Point to evidence: the Gate decisions, DDR rationale, the RAT, your real users, your decision memo.
+What about this deliverable could AI not have generated without you?
+
+The human-specific evidence is the framing from my interviews, the explicit
+static-architecture Gate, the 2026-09-28 RAT and Prediction Stake, the rejected
+and accepted delegated approaches, and the decision criteria. The 11 passing
+code evals verify implementation behavior, but they cannot establish real
+employee matching or job-changing value. The remaining human decision will be
+whether real users completing the deployed task support keeping or changing the
+static scope.

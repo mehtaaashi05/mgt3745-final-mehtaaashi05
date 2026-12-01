@@ -57,7 +57,8 @@ F-04 adds a small, static guide to typical work by line of business, alongside t
 - Profiles are fictional. Do not enter real employee data in the demo form.
 - No approved private opt-in or opt-out process is currently available.
 - The organization must make clear that a conversation is not a formal transfer request and carries no negative standing impact.
-No real-user test has been completed yet. Automated checks with fictional profiles verify the search and snippet behavior, not real employee matching.
+
+Three role-only real-user observations are recorded in [FEEDBACK.md](../docs/FEEDBACK.md) (2026-11-11 to 2026-11-24). Automated checks with fictional profiles verify the search and snippet behavior, not real employee matching.
 
 ## AI assistance
 

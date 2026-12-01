@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test \"evals/**/*.test.js\""
+    "test": "node --test \"evals/**/*.test.js\"",
+    "metric:findability": "node evals/queries/findability-metric.js"
   }
 }

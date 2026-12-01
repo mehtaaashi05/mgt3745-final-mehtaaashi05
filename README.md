@@ -4,7 +4,7 @@
 
 **Deployed URL:** [Deployed Build](https://mehtaaashi05.github.io/mgt3745-final-mehtaaashi05/)
 
-**Status:** Static JSON search and local request-snippet preview work locally. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
+**Status:** Static JSON search and local request-snippet preview are deployed. `npm test` passes 11/11 evals. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
 
 **Hours spent:** 4-6 hours
 
@@ -12,7 +12,7 @@
 
 The page loads fictional profiles from `data/directory.json` and a line-of-business guide for Business Credit and Treasury Management. Search by name, team, or topic. The opt-in form prepares a JSON snippet on your device only; it does not add an entry.
 
-No real-user search test has been completed. Automated tests use fictional records and do not establish that interns can contact real employees.
+Three real users (an intern role-player, a Treasury Management manager, and a marketing intern) were observed on the deployed page; see [FEEDBACK.md](docs/FEEDBACK.md). Each attempted a different task, so the specified profile-finding outcome in [DECISION-001](docs/DECISION-001.md) still needs a same-task rerun. Automated tests use fictional records and do not establish that interns can contact real employees.
 
 ## Who It Is For
 
@@ -45,6 +45,9 @@ Then open http://localhost:8000.
 | Self-review with Homogenization Check | [docs/SELF-REVIEW.md](docs/SELF-REVIEW.md) |
 | Sourcing Audit | [docs/SOURCING-AUDIT.md](docs/SOURCING-AUDIT.md) |
 
+## Dating note
+This repository was created from the course template on 2026-11-02, with earlier project work brought in by the initial commit, so its git history starts then. The RAT and Prediction Stake in `context/EVALS.md` are dated 2026-09-28, before the F-04 generation on 2026-09-30, but this repository's history cannot independently show that. If true: The Stake text was edited on 2026-11-11 when the architecture changed to static curated JSON; see commit `497619d`.
+
 ## AI Use
 
-Historical F-04 drafts from bolt.new and Google AI Studio were reviewed and edited in the workspace; their extra packages were not retained. GitHub Copilot assisted with the static-directory implementation and documentation. These tools are not runtime dependencies. See the [delegation log](docs/DDR-LOG.md) and [Sourcing Audit](docs/SOURCING-AUDIT.md).
+Historical F-04 drafts from bolt.new and Google AI Studio were reviewed and edited in the workspace; their extra packages were not retained. GitHub Copilot assisted with the static-directory implementation and documentation. Claude Code (Anthropic) assisted with final-iteration documentation fixes on 2026-12-01 under [DDR-005](docs/DDR-005.md); it changed no application code or evals. These tools are not runtime dependencies. See the [delegation log](docs/DDR-LOG.md) and [Sourcing Audit](docs/SOURCING-AUDIT.md).

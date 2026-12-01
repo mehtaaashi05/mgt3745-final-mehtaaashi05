@@ -19,4 +19,34 @@
 - Kept `worker/`: the carried-forward architecture specifies Worker + D1, and the repository contains Worker source/test directories and `worker/wrangler.toml`.
 - `npm test` was not executable from the GitHub repository tools used for this audit. Its expected failure is visible in the checked-in `evals/f01.test.js` placeholder, which calls `assert.fail`; run `npm test` in the project environment to confirm locally. No evaluation was written in this audit.
 
-## Audit 2: <YYYY-MM-DD> (final-iteration window, December 9 to 14)
+## Audit 2: 2026-11-24 (pre-final context cleanup)
+
+| File | Reader | Last changed | Finding | Verdict | PR |
+|---|---|---|---|---|---|
+| `context/PROJECT.md` | Copilot | 2026-11-24 | Problem scope is clear, but success measures need to remain outcome/leading/guardrail rather than implementation checklist items. | Keep; success measures added. | — |
+| `context/USERS.md` | Copilot | 2026-11-24 | Evidence distinguishes known observations, assumptions, and inferred claims. | Keep. | — |
+| `context/FEATURES.md` | Copilot | 2026-11-24 | F-01 and F-04 rows match the static implementation. F-02, F-03, F-05, and F-06 exclusions remain explicit. | Keep. | — |
+| `context/DESIGN.md` | Copilot | 2026-11-24 | Placeholder values are replaced with the actual interface tokens and rationale. | Rewrite complete; keep. | — |
+| `context/STYLE.md` | Copilot | 2026-11-24 | Token names match the CSS variables and remain usable without raw values in implementation guidance. | Keep. | — |
+| `context/ARCHITECTURE.md` | Copilot | 2026-11-24 | Static curated JSON and trust boundary are consistent with the current app. | Keep. | — |
+| `context/EVALS.md` | Copilot | 2026-11-24 | 11 code evals pass. Real-user observations and production findings remain separate from code correctness. | Keep; add evidence only and do not inflate synthetic checks into real-user proof. | — |
+| `context/AGENTS.md` | Copilot | 2026-11-24 | Agent setup and test instructions match the repository. | Keep. | — |
+| `context/CLAUDE.md` | Copilot | 2026-11-24 | Persistent app naming and failure-handling rules are present. | Keep. | — |
+| `context/STANDARDS.md` | Copilot | 2026-11-24 | Security and ownership rules are documented; the inherited duplicated numbering was repaired. | Rewrite complete; keep. | — |
+| `context/TOOLS.md` | Copilot | 2026-11-24 | Inventory accurately identifies no runtime third-party dependencies and no active AI or database integration. | Keep. | — |
+| `context/SKILLS.md` | Copilot | 2026-11-24 | Reusable static-loading and delegation patterns match current implementation. | Keep. | — |
+| `README.md` | Copilot | 2026-11-24 | Live URL and run instructions are present; update status to include the final verified test count and remaining evidence gap. | Rewrite complete; keep. | — |
+| `docs/DECISION-001.md` | Copilot | 2026-11-24 | Criteria exist and real observations are recorded, but only one observation clearly tested the specified search outcome. | Keep; iterate and rerun that outcome. | — |
+| `docs/FEEDBACK.md` | Copilot | 2026-11-24 | Three role-only observations exist, but they are not all identical findability tests. | Keep; add evidence only. | — |
+| `docs/SELF-REVIEW.md` | Copilot | 2026-11-24 | Template is replaced with evidence-linked findings and an explicit evidence boundary. | Rewrite complete; keep. | — |
+
+### Verdict
+
+The static product and code evals are ready for final iteration. The remaining
+release blockers are an independent judgment result and a December final audit.
+
+## Final Audit 2: December 9 to 14, 2026 (not yet performed)
+
+Status: pending. This final audit must be dated when it is actually performed,
+cover every file in `context/`, and use a PR or commit as the recorded change
+evidence. Do not backdate or claim this audit has occurred.

@@ -25,6 +25,15 @@ a request snippet for manual curation. Out: messaging, identity verification,
 transfer requests, and manager approvals. Deferred: a real private intake and
 removal process, real employee profiles, and automated publishing.
 
+## Success measures
+
+- **Outcome:** 3 of 3 observed users can find a specified fictional profile by
+  name, team, or topic on the deployed page.
+- **Leading indicator:** 3 of 3 specified findability searches return the
+  expected profile in a rerunnable local test.
+- **Guardrail:** all 11 code evals pass, and no real employee data or submitted
+  opt-in request is added to the public directory.
+
 ## Constraints
 
 The project is a zero-budget static site using a checked-in JSON file and no

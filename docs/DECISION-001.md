@@ -2,6 +2,16 @@
 
 ## Committed before the evidence (2026-11-19)
 
+> **Record note (added 2026-12-01):** Git history does not support the date
+> above. This file was still the unfilled template on 2026-11-17, and the
+> criteria below were first committed on 2026-11-24 (commit `3edb967`), in
+> the same commit as the result. The three observations in
+> [FEEDBACK.md](FEEDBACK.md) are dated 2026-11-11, 2026-11-23, and 2026-11-24,
+> so they were collected before the criteria were committed. Treat the
+> resolution below as written after the evidence. The planned rerun of the
+> specified-search task is the first test against criteria that were committed
+> in advance.
+
 Default action: ship the static fictional directory and keep real opt-in data
 out of scope.
 

@@ -11,12 +11,45 @@ snippet in the browser; it does not submit, store, or publish the request.
 There is no Worker, D1 database, or browser `localStorage` data flow.
 
 The GitHub Pages workflow runs the tests and publishes the static files when
-changes reach `main` if the tests pass. Deployment is not verified until the
-workflow succeeds and its public URL is checked. See the [Sourcing
+changes reach `main` if the tests pass. Deployment was verified on
+2026-11-11 (workflow run 43132898973) and the public URL returned HTTP 200
+again on 2026-12-01. See the [Sourcing
 Audit](../docs/SOURCING-AUDIT.md) and [Deployment
 Notes](../docs/DEPLOY.md) for the current inventory and deployment status.
 The current decision is [ADR-002](../docs/ADR-002.md); it supersedes the
 historical Worker/D1 decision recorded below.
+
+## Current diagram (2026-12-01)
+
+```mermaid
+flowchart LR
+  subgraph Repo["GitHub repository (public)"]
+    SRC["index.html · app.js · styles.css"]
+    JSON["data/directory.json<br/>fictional profiles"]
+  end
+  subgraph CI["GitHub Actions"]
+    TEST["npm test (11 evals)"] --> DEPLOY["deploy-pages"]
+  end
+  subgraph Host["GitHub Pages (public, no auth)"]
+    SITE["Static site + directory.json"]
+  end
+  subgraph Browser["Visitor's browser"]
+    SEARCH["Search + guide<br/>(read-only)"]
+    FORM["Opt-in form → JSON snippet<br/>stays on device"]
+  end
+  MAINT["Maintainer<br/>(manual curation)"]
+
+  SRC --> TEST
+  JSON --> TEST
+  DEPLOY --> SITE
+  SITE -- "GET directory.json" --> SEARCH
+  FORM -. "copied by hand only;<br/>no approved private channel yet" .-> MAINT
+  MAINT -. "edit JSON + redeploy" .-> JSON
+```
+
+**Trust boundary:** everything in the repository and on Pages is public. The
+only data a visitor types (the opt-in form) never leaves their browser. There
+is no server, database, API key, model call, or analytics.
 
 ## Current trust boundary and data handling
 
@@ -41,7 +74,7 @@ historical Worker/D1 decision recorded below.
   its service terms. The app does not intentionally collect analytics or send
   form data to the host.
 
-## The Gate: HW4 rerun
+## Historical Gate: HW4 rerun (superseded)
 
 Where should entries live now that they must survive a cleared cache?
 
@@ -59,9 +92,12 @@ The HW3 weights are unchanged. Inspectability and time-to-working remain the hig
 
 The historical comparison selected Build because it kept the Worker, SQL schema, validation, and data flow inspectable while meeting the cleared-cache requirement. This was an architectural decision, not a description of a deployed service. The static curated-data decision in [ADR-002](../docs/ADR-002.md) supersedes it.
 
-## ADR-002: Entries move from localStorage to Cloudflare D1
+## Historical (HW4): Entries move from localStorage to Cloudflare D1
 
-**Status:** Accepted
+**Status:** Superseded on 2026-11-11 by [docs/ADR-002.md](../docs/ADR-002.md)
+(static curated directory). Never deployed. Kept unedited below as the HW4
+record; the heading was renamed on 2026-12-01 so it is not confused with the
+current ADR-002.
 **Supersedes:** ADR-001
 
 ### Context

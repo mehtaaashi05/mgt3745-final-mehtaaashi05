@@ -32,6 +32,7 @@ matching.
 | F-01d: Preparing a request does not change curated directory data. | Test | `evals/f01.test.js` |
 | F-01e: Malformed profiles are rejected. | Test | `evals/f01.test.js` |
 | F-01f: Blank request fields are rejected. | Test | `evals/f01.test.js` |
+| F-01g: No real profile is published without an approved intake and removal process. | Review + metric guardrail | `npm run metric:findability` (`guardrail=fictional-only`); `data/directory.json` review |
 | F-04-1: Guide lists Business Credit and Treasury Management. | Test | `evals/f04-guide.test.js` |
 | F-04-2: Every guide area has a summary and conversation starter. | Test | `evals/f04-guide.test.js` |
 | F-04-3: Every summary is labeled illustrative. | Test | `evals/f04-guide.test.js` |
@@ -68,14 +69,24 @@ demonstrate search and guide usability with fictional profiles, but it does not
 test whether a real employee is available or whether the search changes
 exploration behavior. That claim remains gated on real-user evidence.
 
-**Production verdict:** The deployed URL is live and the static asset flow
-works. Three role-only observations are recorded in
-[FEEDBACK.md](../docs/FEEDBACK.md). One searched for a profile, one prepared
-an entry, and one used the guide. This supports early usability; it does not
-prove real employee matching or product-market fit.
+**Production verdict (2026-12-01):** The site is deployed on GitHub Pages
+through the Actions workflow (see [DEPLOY.md](../docs/DEPLOY.md)) and returned
+HTTP 200 on 2026-12-01. Measured against the success measures in
+[PROJECT.md](PROJECT.md) and the revised criteria in
+[DECISION-001](../docs/DECISION-001.md):
 
-The site is not considered deployed until the GitHub Pages workflow succeeds
-and its public URL is verified.
+| Measure | Result (n = 3, counts only) |
+|---|---|
+| Outcome: each user completes their role's task on the deployed page | 3 of 3 (an intern searched; a manager prepared an opt-in entry; an intern used the guide) |
+| Disappointment: "very" or "somewhat" | 3 of 3 (1 very, 2 somewhat) |
+| Leading indicator: `npm run metric:findability` | `outcome=3/3; guardrail=fictional-only` |
+| Guardrail: `npm test`, fictional data, nothing submitted | 11/11 passed; 3 fictional profiles with `example.invalid` contacts; the form submits nothing |
+| Judgment eval (second grader) | 5 of 5 Pass ([judgment.md](../evals/judgment.md)) |
+
+Verdict: the deployed prototype does its three jobs for the people who tried
+it. That is an early problem-solution signal. With one user per task and no
+real employee profiles, it is not evidence of product-market fit or of real
+intern-to-employee matching.
 
 ## 7. Historical HW3/HW4 records
 

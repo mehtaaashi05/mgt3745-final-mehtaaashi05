@@ -11,6 +11,17 @@ The JSON file is public to everyone who can access the site and repository. Only
 
 The opt-in form only displays a JSON snippet in the browser. It does not send the form data, write to the directory, or enroll anyone. No approved private handoff is configured, so do not enter real details.
 
+## Deploy from a clean checkout
+
+1. Fork or clone the repository and push it to GitHub as a public repository.
+2. In **Settings → Pages**, set the source to **GitHub Actions**.
+3. Push to `main` (or run the workflow manually from the Actions tab). The
+   workflow runs `npm test` and deploys only if every eval passes.
+4. Open the URL shown on the deploy job and confirm it loads.
+
+**Secrets:** none. The site has no backend, API key, or model call, so no
+repository or Worker secret is required.
+
 ## Local preview
 
 From the repository root:

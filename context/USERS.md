@@ -1,6 +1,4 @@
-# USERS.md
-
-# User research and jobs
+# USERS.md: User research and jobs
 
 ## Interview synthesis
 
@@ -59,8 +57,11 @@ journey
   title One session
   section Arrive
     Opens the page: 4: Intern
-  section Act
-    Prepares a local request: 3: Employee
-  section Return
-    Comes back on another device: 3: Intern
+  section Search
+    Searches by team or topic: 4: Intern
+    Picks a profile to contact: 3: Intern
+  section Prepare
+    Reads a line-of-business guide: 4: Intern
+  section Opt in
+    Prepares a local request snippet: 3: Employee
 ```

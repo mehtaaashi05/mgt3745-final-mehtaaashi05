@@ -9,7 +9,7 @@
 **Hours spent:** 12-14 hours
 
 ## See It Work
-
+![See It Work](docs/img/see-it-work.png)
 The page loads fictional profiles from `data/directory.json` and a line-of-business guide for Business Credit and Treasury Management. Search by name, team, or topic. The opt-in form prepares a JSON snippet on your device only; it does not add an entry.
 
 Three real users (an intern interested in Business Credit, a Treasury Management manager, and a marketing intern) were observed on the deployed page; see [FEEDBACK.md](docs/FEEDBACK.md). Each completed their role's task, and [DECISION-001](docs/DECISION-001.md) resolves to ship under revised criteria that are dated and marked as written after the evidence. Automated tests use fictional records and do not establish that interns can contact real employees.

@@ -62,7 +62,7 @@ Three role-only real-user observations are recorded in [FEEDBACK.md](../docs/FEE
 
 ## AI assistance
 
-AI assisted with the static-directory implementation and documentation. I reviewed the changes against the repository and tested the app and curated
+AI assisted with the static-directory implementation and documentation, except the F-01c/F-01f blank-field rejection, which was kept human ([DDR-006](../docs/DDR-006.md)). I reviewed the changes against the repository and tested the app and curated
 data. The static app makes no Worker or server requests; its trust boundary is
 documented in [ARCHITECTURE.md](ARCHITECTURE.md) and
 [ADR-002](../docs/ADR-002.md). The checked-in profiles are fictional.

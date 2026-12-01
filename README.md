@@ -6,13 +6,13 @@
 
 **Status:** Static JSON search and local request-snippet preview are deployed. `npm test` passes 11/11 evals. The form does not submit or publish requests. Profiles are fictional; no approved private opt-in or opt-out channel exists, so do not enter real employee data.
 
-**Hours spent:** 4-6 hours
+**Hours spent:** 12-14 hours
 
 ## See It Work
 
 The page loads fictional profiles from `data/directory.json` and a line-of-business guide for Business Credit and Treasury Management. Search by name, team, or topic. The opt-in form prepares a JSON snippet on your device only; it does not add an entry.
 
-Three real users (an intern role-player, a Treasury Management manager, and a marketing intern) were observed on the deployed page; see [FEEDBACK.md](docs/FEEDBACK.md). Each attempted a different task, so the specified profile-finding outcome in [DECISION-001](docs/DECISION-001.md) still needs a same-task rerun. Automated tests use fictional records and do not establish that interns can contact real employees.
+Three real users (an intern role-player, a Treasury Management manager, and a marketing intern) were observed on the deployed page; see [FEEDBACK.md](docs/FEEDBACK.md). Each completed their role's task, and [DECISION-001](docs/DECISION-001.md) resolves to ship under revised criteria that are dated and marked as written after the evidence. Automated tests use fictional records and do not establish that interns can contact real employees.
 
 ## Who It Is For
 
@@ -50,4 +50,4 @@ This repository was created from the course template on 2026-11-02, with earlier
 
 ## AI Use
 
-Historical F-04 drafts from bolt.new and Google AI Studio were reviewed and edited in the workspace; their extra packages were not retained. GitHub Copilot assisted with the static-directory implementation and documentation. Claude Code (Anthropic) assisted with final-iteration documentation fixes on 2026-12-01 under [DDR-005](docs/DDR-005.md); it changed no application code or evals. These tools are not runtime dependencies. See the [delegation log](docs/DDR-LOG.md) and [Sourcing Audit](docs/SOURCING-AUDIT.md).
+Historical F-04 drafts from bolt.new and Google AI Studio were reviewed and edited in the workspace; their extra packages were not retained. GitHub Copilot assisted with the static-directory implementation and documentation, except the F-01c/F-01f blank-field rejection in `buildOptInRequest`, which I wrote by hand ([DDR-006](docs/DDR-006.md)). Claude Code (Anthropic) assisted with final-iteration documentation fixes on 2026-12-01 under [DDR-005](docs/DDR-005.md); it changed no application code or evals. These tools are not runtime dependencies. See the [delegation log](docs/DDR-LOG.md) and [Sourcing Audit](docs/SOURCING-AUDIT.md).

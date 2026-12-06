@@ -6,7 +6,8 @@ agent follows without being asked.
 
 ## Read first
 
-PROJECT.md, FEATURES.md, ARCHITECTURE.md, STANDARDS.md, TOOLS.md, STYLE.md.
+PROJECT.md, FEATURES.md, ARCHITECTURE.md, STANDARDS.md, TOOLS.md, STYLE.md,
+DESIGN.md, EVALS.md.
 Do not read /curiosity unless asked.
 
 ## Rules

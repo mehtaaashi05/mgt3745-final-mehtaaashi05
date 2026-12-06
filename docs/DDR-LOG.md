@@ -9,4 +9,4 @@
 | DDR-005 | 2026-12-01 | Final-iteration documentation fixes: missing DDR files, retrospective labels, commit-date note, stale text, AI Use | Claude Code | ~1.5 (estimate) | `npm test`, `git diff --check`, my review of the pull request diff | Done |
 | DDR-006 | 2026-11-11 (recorded 2026-12-01) | Kept human: F-01c/F-01f trimming and blank-field rejection in `buildOptInRequest` | None (me, by hand) | 0 delegated | `evals/f01.test.js` F-01c and F-01f; `npm test` 11/11 | Done |
 | DDR-007 | 2026-12-01 | Fix guide-content placement and selected-button contrast (F-04 interface) | Claude Code | ~0.15 (estimate) | `npm test`, ID check, contrast calculation, my live-page check after merge | Done |
-| DDR-008 | 2026-12-06 | Audit 2: fact gathering with `.github/prompts/audit.prompt.md`; verdicts are mine | Claude Code | ~0.75 (estimate) | Dates against `git log`, `npm test`, every context file listed with a verdict and PR | In progress |
+| DDR-008 | 2026-12-06 | Audit 2: fact gathering with `.github/prompts/audit.prompt.md`; verdicts are mine | Claude Code | ~0.75 (estimate) | Dates against `git log`, `npm test`, every context file listed with a verdict and PR | Done |

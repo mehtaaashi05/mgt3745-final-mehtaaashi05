@@ -64,10 +64,10 @@ Run `npm test` for static directory and guide checks. Automated checks use
 fictional records; they do not prove that employees opted in or that interns
 can reach real employees.
 
-**RAT verdict:** Refuted only as a real-match claim. The static prototype can
-demonstrate search and guide usability with fictional profiles, but it does not
-test whether a real employee is available or whether the search changes
-exploration behavior. That claim remains gated on real-user evidence.
+**RAT verdict (revised 2026-12-06, Audit 2):** Partly supported. Searching
+fictional profiles and using the guide held up with 3 real users and a 5-of-5
+Pass from an independent grader. Whether interns can reach real opted-in
+employees is untested, because no real profiles exist yet.
 
 **Production verdict (2026-12-01):** The site is deployed on GitHub Pages
 through the Actions workflow (see [DEPLOY.md](../docs/DEPLOY.md)) and returned

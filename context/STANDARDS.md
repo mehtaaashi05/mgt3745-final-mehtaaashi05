@@ -6,7 +6,7 @@ Status: ACTIVE. Updated 2026-12-01 to match the static directory (ADR-002).
 2. Put user-facing elements and their initial attributes in `index.html`, visual states in `styles.css`, and storage or interaction decisions in `app.js`; a feature is incomplete when its logic is split across those ownership boundaries.
 3. Comment the directory's invariants when they could be accidentally broken, especially that preparing a request never changes the directory data; leave self-evident DOM operations uncommented.
 4. Begin each commit message with an action verb and name the user-visible result, using a form such as `Keep note text after a failed save` rather than a vague message like `Update files`.
-5. Do not turn note text into an HTML string: `innerHTML`, `outerHTML`, and `insertAdjacentHTML` are forbidden for note content; create elements and assign text through DOM APIs instead.
+5. Do not turn directory entry text into an HTML string: `innerHTML`, `outerHTML`, and `insertAdjacentHTML` are forbidden for entry content; create elements and assign text through DOM APIs instead.
 6. No credential in the repository. Not in code, not in config, not in a context file.
 7. A failure is shown to the user on the page and is never thrown to the console.
 8. No stray `console.log` in app code. (The CLI metric script in `evals/queries/` prints its result by design.)

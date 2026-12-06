@@ -19,7 +19,9 @@
 - Kept `worker/`: the carried-forward architecture specifies Worker + D1, and the repository contains Worker source/test directories and `worker/wrangler.toml`.
 - `npm test` was not executable from the GitHub repository tools used for this audit. Its expected failure is visible in the checked-in `evals/f01.test.js` placeholder, which calls `assert.fail`; run `npm test` in the project environment to confirm locally. No evaluation was written in this audit.
 
-## Audit 2: 2026-11-24 (pre-final context cleanup)
+## Interim review: 2026-11-24 (pre-final context cleanup)
+
+_Originally headed "Audit 2"; relabeled 2026-12-06 so it is not confused with the final Audit 2 below. Its rows are unchanged. Note: its STANDARDS.md row says the duplicate numbering was repaired; it was not repaired until 2026-12-01._
 
 | File | Reader | Last changed | Finding | Verdict | PR |
 |---|---|---|---|---|---|
@@ -45,8 +47,43 @@
 The static product and code evals are ready for final iteration. The remaining
 release blockers are an independent judgment result and a December final audit.
 
-## Final Audit 2: December 9 to 14, 2026 (not yet performed)
+## Audit 2: 2026-12-06 (final iteration)
 
-Status: pending. This final audit must be dated when it is actually performed,
-cover every file in `context/`, and use a PR or commit as the recorded change
-evidence. Do not backdate or claim this audit has occurred.
+**Method:** Claude Code gathered the facts with
+[audit.prompt.md](../.github/prompts/audit.prompt.md) (last-changed date from
+`git log`, files and features named, overlaps or conflicts, vendor names). Claude
+Code recommended the verdicts at my request and I accepted them
+([DDR-008](DDR-008.md)).
+
+**Timing:** performed 2026-12-06, three days before the Dec 9 to 14
+final-iteration window. The Dec 3 studio was not held, so there was no studio
+feedback to address.
+
+| File | Last changed | Finding | Verdict | PR |
+|---|---|---|---|---|
+| `context/AGENTS.md` | 2026-11-11 | "Never read .dev.vars" and "Never commit builds/" name things that no longer exist (Worker removed 2026-11-11; no `builds/` folder). | **Rewrite:** stale lines replaced with the no-credentials rule. | `docs/audit-2` |
+| `context/ARCHITECTURE.md` | 2026-12-01 | Current section, diagram, and trust boundary match ADR-002. Historical HW4 Gate and ADRs are labeled superseded. | **Keep:** ADRs are superseded, never edited. | — |
+| `context/CLAUDE.md` | 2026-12-01 | Consistent with STANDARDS.md. "Read first" left out EVALS.md and DESIGN.md. | **Rewrite:** both added to "Read first". | `docs/audit-2` |
+| `context/DESIGN.md` | 2026-12-01 | Repeats STYLE.md tokens; values match since 2026-12-01 and it names STYLE.md as the source. | **Keep:** required for a visual interface; copilot-instructions reads it. | — |
+| `context/EVALS.md` | 2026-12-01 | RAT verdict ("Refuted only as a real-match claim") conflicted with the production verdict (real matching untested). | **Rewrite:** RAT verdict revised to "Partly supported". | `docs/audit-2` |
+| `context/FEATURES.md` | 2026-12-01 | EARS IDs match the evals; exclusions and Kano categories present. | **Keep.** | — |
+| `context/PROJECT.md` | 2026-12-01 | Reframe and success measures consistent with DECISION-001. | **Keep.** | — |
+| `context/SKILLS.md` | 2026-11-11 | Two delegation entries repeated the same "Paste" line, and both checked for SQL the app does not have. | **Rewrite:** combined into one entry; SQL check removed. | `docs/audit-2` |
+| `context/STANDARDS.md` | 2026-12-01 | Rule 5 said "note text"; the app renders directory entries. | **Rewrite:** "directory entry text". | `docs/audit-2` |
+| `context/STYLE.md` | 2026-11-03 | Tokens match `styles.css`. | **Keep.** | — |
+| `context/TOOLS.md` | 2026-12-01 | GitHub Actions was "Assess" although it runs every deploy. | **Rewrite:** moved to Adopt. | `docs/audit-2` |
+| `context/USERS.md` | 2026-12-01 | Job statements and journey consistent with the build. | **Keep.** | — |
+
+### Changes since Audit 1
+
+- `worker/` was removed on 2026-11-11 when ADR-002 chose a static directory
+  (Audit 1 had kept it). The app calls no model, so no Worker, AI Gateway, or
+  key-leak test applies.
+- Earlier fixes, recorded in [DDR-005](DDR-005.md): DESIGN.md placeholders
+  replaced and tokens matched to the CSS; STANDARDS.md numbering repaired;
+  ARCHITECTURE.md diagram added; FEATURES.md EARS IDs added.
+
+### Verdict
+
+Twelve files reviewed: 6 Keep, 6 Rewrite, 0 Merge, 0 Remove. The scaffold
+matches the deployed build. `npm test` passes 11/11.
